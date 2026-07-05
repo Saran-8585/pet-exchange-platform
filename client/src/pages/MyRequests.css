@@ -1,0 +1,32 @@
+.myrequests-header { display: flex; justify-content: space-between; align-items: center; }
+
+.myrequests-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: var(--space-xl);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.tab {
+  padding: 12px 24px;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all var(--transition-fast);
+}
+
+.tab:hover { color: var(--color-text-primary); }
+.tab-active { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+
+.myrequest-card { padding: var(--space-md); }
+.myrequest-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-sm); }
+.myrequest-pet { display: flex; align-items: center; gap: var(--space-xs); margin-bottom: var(--space-sm); }
+.myrequest-desc { font-size: var(--font-size-sm); color: var(--color-text-secondary); margin-bottom: var(--space-sm); }
+.myrequest-caretypes { display: flex; flex-wrap: wrap; gap: 4px; }
+
+.font-medium { font-weight: 500; }

@@ -1,0 +1,18 @@
+.notif-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-lg); }
+.notif-list { display: flex; flex-direction: column; gap: var(--space-sm); }
+.notif-item-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+.notif-item-card:hover { background: var(--color-bg-secondary); }
+.notif-unread-card { border-left: 3px solid var(--color-primary); }
+.notif-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+.notif-body { flex: 1; }
+.notif-title { font-weight: 600; font-size: var(--font-size-sm); margin-bottom: 4px; }
+.notif-message { font-size: var(--font-size-sm); color: var(--color-text-secondary); margin-bottom: 4px; line-height: 1.4; }
+.notif-time { font-size: var(--font-size-xs); color: var(--color-text-muted); }
+.notif-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--color-primary); flex-shrink: 0; margin-top: 8px; }

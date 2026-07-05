@@ -1,0 +1,46 @@
+.admin-nav { display: flex; gap: 0; margin-bottom: var(--space-xl); border-bottom: 2px solid var(--color-border); }
+.admin-nav-link {
+  padding: 12px 24px;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all var(--transition-fast);
+}
+.admin-nav-link:hover { color: var(--color-text-primary); }
+.admin-nav-active { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+
+.admin-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-md); }
+.admin-stat-card { text-align: center; padding: var(--space-lg); }
+.admin-stat-card h3 { font-size: var(--font-size-sm); text-transform: uppercase; letter-spacing: 0.5px; color: var(--color-text-muted); margin-bottom: var(--space-sm); }
+.admin-stat-number { font-size: 36px; font-weight: 800; color: var(--color-text-primary); }
+.admin-stat-sub { font-size: var(--font-size-xs); color: var(--color-text-muted); margin-top: 4px; }
+
+.admin-toolbar { margin-bottom: var(--space-lg); }
+.admin-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+}
+.admin-search:focus { outline: none; border-color: var(--color-border-focus); }
+
+.admin-table-wrap { overflow-x: auto; padding: 0; }
+.admin-table { width: 100%; border-collapse: collapse; }
+.admin-table th { text-align: left; padding: 12px 16px; font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.5px; color: var(--color-text-muted); background: var(--color-bg-secondary); border-bottom: 1px solid var(--color-border); }
+.admin-table td { padding: 12px 16px; border-bottom: 1px solid var(--color-border); }
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: var(--color-bg-secondary); }
+.admin-row-removed { opacity: 0.5; }
+
+.admin-user-cell { display: flex; align-items: center; gap: var(--space-sm); }
+.admin-actions { display: flex; gap: 4px; flex-wrap: wrap; }
+
+@media (max-width: 768px) {
+  .admin-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .admin-table { font-size: var(--font-size-sm); }
+}
